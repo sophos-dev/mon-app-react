@@ -9,7 +9,7 @@ import Contact from './pages/Contact'
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/mon-app-react">
       <Routes>
         <Route path="/" element={<Layout />}>
           <Route index element={<Home />} />

@@ -7,6 +7,7 @@ export default defineConfig({
     react(),
     tailwindcss(),
   ],
+  base: '/mon-app-react/',
   resolve: {
     dedupe: ['react', 'react-dom', 'react-router-dom'],
   },
